@@ -1,6 +1,7 @@
 SendCutSend Fusion 360 – Manual OAuth Fix (Launcher-Bypass)
 
-This script fixes SendCutSend login in Fusion 360 when the built-in “Connect with SendCutSend” button is broken.
+This script fixes SendCutSend login in Fusion 360 when the built-in “Connect with SendCutSend” button that does not work for me on a windows 10 64 pro PC.
+I tried running fusion360 & the Nlauncher app in admin mode, which did nothing. The steps below solve the problem manually.
 
 The official add-in relies on a fusion360:// callback that often never reaches Fusion.
 When that happens, login succeeds in the browser but Fusion stays stuck on the red Connect button.
